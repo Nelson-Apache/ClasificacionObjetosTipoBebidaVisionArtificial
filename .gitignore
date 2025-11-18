@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Modelos entrenados (archivos grandes ~500MB)
+models/*.h5
+models/*.keras
+models/*.pb
+models/variables/
+models/assets/
+
+# Resultados generados
+results/*.png
+results/*.jpg
+results/*.jpeg
+results/*.xlsx
+results/*.csv
+results/*.txt
+
+# Dataset - Solo mantener metadata, ignorar imágenes
+Product detection.v1i.tensorflow/**/*.jpg
+Product detection.v1i.tensorflow/**/*.jpeg
+Product detection.v1i.tensorflow/**/*.png
+dataset_classification/**/*.jpg
+dataset_classification/**/*.jpeg
+dataset_classification/**/*.png
+
+# Mantener solo archivos de anotaciones y README
+!Product detection.v1i.tensorflow/**/_annotations.csv
+!Product detection.v1i.tensorflow/**/README*.txt
+
+# Data procesada
+data/*.npy
+data/*.pkl
+data/*.h5
+
+# Capturas temporales de la cámara
+capture_*.jpg
+temp_audio.mp3
+
+# Logs
+*.log
+logs/
+
+# Temporal files
+*.tmp
+*.temp
+*.bak
+*.swp

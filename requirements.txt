@@ -1,0 +1,16 @@
+gtts
+kaggle
+matplotlib
+numpy
+opencv-python
+openpyxl
+pandas
+pyttsx3
+pywt
+requests
+scikit-image
+scikit-learn
+scipy
+seaborn
+tensorflow
+tqdm

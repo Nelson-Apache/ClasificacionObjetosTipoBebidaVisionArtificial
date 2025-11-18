@@ -1,0 +1,2 @@
+# Los modelos entrenados (.h5, .keras) son ignorados por .gitignore
+# Ejecuta `python src/train_models.py` para generar los modelos localmente
